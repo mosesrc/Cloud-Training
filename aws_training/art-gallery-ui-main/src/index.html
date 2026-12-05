@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./css/css-reset.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+    <link rel="stylesheet" href="./css/media-queries.css" />
+
+    <title>Art Gallery Website | Home</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 class="big-shoulders-bold header__title-desktop gradient-text">
+          Modern <br />
+          Art Gallery
+        </h1>
+
+        <div class="black__rect"></div>
+
+        <div class="image-container">
+          <picture>
+            <source
+              srcset="
+                ./assets/images/desktop/image-hero.jpg    1x,
+                ./assets/images/desktop/image-hero@2x.jpg 2x
+              "
+              media="(min-width: 1200px)"
+            />
+            <source
+              srcset="
+                ./assets/images/tablet/image-hero.jpg    1x,
+                ./assets/images/tablet/image-hero@2x.jpg 2x
+              "
+              media="(min-width: 768px)"
+            />
+            <source
+              srcset="
+                ./assets/images/mobile/image-hero.jpg    1x,
+                ./assets/images/mobile/image-hero@2x.jpg 2x
+              "
+              media="(min-width: 375px)"
+            />
+
+            <img
+              src="./assets/images/mobile/image-hero@2x.jpg"
+              alt="couple looking at art"
+            />
+          </picture>
+        </div>
+
+        <div class="header__content">
+          <h1 class="big-shoulders-bold header__title">
+            Modern <br />
+            Art Gallery
+          </h1>
+
+          <p class="outfit-regular header__description">
+            The arts in the collection of the Modern Art Gallery all started
+            from a spark of inspiration. Will these pieces inspire you? Visit us
+            and find out
+          </p>
+
+          <div class="header__cta-btn">
+            <p>Our location</p>
+            <a href="location.html">
+              <div>
+                <img
+                  class="arrow"
+                  src="./assets/images/icon-arrow-right.svg"
+                  alt="right arrow"
+                />
+              </div>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section>
+          <div class="grid-container">
+            <div class="grid__item item1">
+              <div class="image-container">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/desktop/image-grid-1.jpg    1x,
+                      ./assets/images/desktop/image-grid-1@2x.jpg 2x
+                    "
+                    media="(min-width: 1200px)"
+                  />
+                  <source
+                    srcset="
+                      ./assets/images/tablet/image-grid-1.jpg    1x,
+                      ./assets/images/tablet/image-grid-1@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./assets/images/mobile/image-grid-1.jpg    1x,
+                      ./assets/images/mobile/image-grid-1@2x.jpg 2x
+                    "
+                    media="(min-width: 375px)"
+                  />
+
+                  <img
+                    src="./assets/images/mobile/image-grid-1@2x.jpg"
+                    alt="art gallery"
+                  />
+                </picture>
+              </div>
+
+              <div>
+                <div class="grid__description-view">
+                  <h2 class="big-shoulders-bold grid__title-black">
+                    Your day 
+                    at the gallery
+                  </h2>
+
+                  <p class="outfit-regular grid__description-grey">
+                    Wander through our distinct collections and find new
+                    insights about our artists. Dive into the details of their
+                    creative process.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid__item item2">
+              <div class="image-container">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/desktop/image-grid-2.jpg    1x,
+                      ./assets/images/desktop/image-grid-2@2x.jpg 2x
+                    "
+                    media="(min-width: 1200px)"
+                  />
+                  <source
+                    srcset="
+                      ./assets/images/tablet/image-grid-2.jpg    1x,
+                      ./assets/images/tablet/image-grid-2@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./assets/images/mobile/image-grid-2.jpg    1x,
+                      ./assets/images/mobile/image-grid-2@2x.jpg 2x
+                    "
+                    media="(min-width: 375px)"
+                  />
+
+                  <img
+                    src="./assets/images/mobile/image-grid-2@2x.jpg"
+                    alt="bench in art gallery"
+                  />
+                </picture>
+              </div>
+            </div>
+            <div class="grid__item item3">
+              <div class="image-container">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/desktop/image-grid-3.jpg    1x,
+                      ./assets/images/desktop/image-grid-3@2x.jpg 2x
+                    "
+                    media="(min-width: 1000px)"
+                  />
+                  <source
+                    srcset="
+                      ./assets/images/tablet/image-grid-3.jpg    1x,
+                      ./assets/images/tablet/image-grid-3@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./assets/images/mobile/image-grid-3.jpg    1x,
+                      ./assets/images/mobile/image-grid-3@2x.jpg 2x
+                    "
+                    media="(min-width: 375px)"
+                  />
+
+                  <img
+                    src="./assets/images/mobile/image-grid-3@2x.jpg"
+                    alt="gallery hall"
+                  />
+                </picture>
+              </div>
+            </div>
+
+            <div class="grid__item item4">
+              <h2 class="big-shoulders-bold grid__title-white">
+                Come &amp; be <br />
+                inspired
+              </h2>
+
+              <p class="outfit-regular grid__description-white">
+                We’re excited to welcome you to our gallery and see how our
+                collections influence you.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="home__footer">
+        <h3 class="big-shoulders-bold footer__title-home">
+          Modern <br />
+          Art Gallery
+        </h3>
+
+        <p class="outfit-regular footer__description-home">
+          The Modern Art Gallery is free to all visitors and open seven days a
+          week from 8am to 9pm. Find us at 99 King Street, Newport, USA.
+        </p>
+
+        <div class="icon-container">
+          <div class="icon">
+            <img src="./assets/images/icon-facebook.svg" alt="icon-facebook" />
+          </div>
+          <div class="icon">
+            <img
+              src="./assets/images/icon-instagram.svg"
+              alt="icon-instagram"
+            />
+          </div>
+          <div class="icon">
+            <img src="./assets/images/icon-twitter.svg" alt="icon-twitter" />
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
